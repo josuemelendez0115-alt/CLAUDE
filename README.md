@@ -4,7 +4,10 @@ A personal project workspace.
 
 ## Getting Started
 
-Clone the repository and explore the contents.
+```bash
+git clone https://github.com/josuemelendez0115-alt/CLAUDE.git
+cd CLAUDE
+```
 
 ## Contributing
 
